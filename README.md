@@ -67,12 +67,16 @@ Check current official guidance before publishing. The user remains responsible 
 
 This is a portable Markdown Agent Skill for hosts that accept a SKILL.md instruction file. Tool integrations vary by host. No particular connector, MCP server, model, or paid service is bundled or guaranteed.
 
+## Project documentation
+
+- [Installation and first run](docs/INSTALLATION.md)
+- [Version 1.0.0 release notes](docs/RELEASE_NOTES_v1.0.0.md)
+- [Changelog](CHANGELOG.md)
+- [Contributing guidelines](CONTRIBUTING.md)
+- [Security policy](SECURITY.md)
+
 ## License
 
 MIT. See LICENSE.
 
-## Contributing
-
-Issues and pull requests are welcome. Include the host and version, documented tool/integration schema, steps to reproduce, and expected versus actual behavior.
-
-Never submit API keys, passwords, OAuth tokens, private channel data, or copyrighted media.
+Issues and pull requests are welcome. Use the repository issue templates and read CONTRIBUTING.md first. Never submit API keys, passwords, OAuth tokens, private channel data, or copyrighted media.
