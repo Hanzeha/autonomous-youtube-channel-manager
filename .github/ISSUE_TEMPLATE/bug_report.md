@@ -1,7 +1,7 @@
 ---
 name: Bug report
 about: Report an incorrect instruction, broken workflow, or reproducible issue
- title: "[Bug]: "
+title: "[Bug]: "
 labels: bug
 assignees: ""
 ---
