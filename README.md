@@ -67,6 +67,10 @@ Check current official guidance before publishing. The user remains responsible 
 
 This is a portable Markdown Agent Skill for hosts that accept a SKILL.md instruction file. Tool integrations vary by host. No particular connector, MCP server, model, or paid service is bundled or guaranteed.
 
+## Dashboard companion
+
+A responsive companion dashboard is included in [index.html](index.html). It generates workflow-specific prompts for use with an AI host where this Skill is installed and stores an optional channel profile locally in the browser. It is not an AI backend or YouTube API integration. See [Dashboard guide](docs/DASHBOARD.md) for details and GitHub Pages setup.
+
 ## Project documentation
 
 - [Installation and first run](docs/INSTALLATION.md)
