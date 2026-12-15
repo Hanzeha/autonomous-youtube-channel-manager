@@ -44,7 +44,7 @@ Host interfaces and supported formats change. If an app does not support Skills,
 
 ## Use the companion dashboard
 
-Open the [YouTube Studio AI dashboard](https://nadeemahmadbc.github.io/autonomous-youtube-channel-manager/) after the Pages deployment succeeds. It builds task prompts for the installed Skill. See [Dashboard guide](DASHBOARD.md).
+Open the [YouTube Studio AI dashboard](https://nadeemahmadbc.github.io/autonomous-youtube-channel-manager/) after the Pages deployment succeeds. If this is the first deployment, the repository owner must first choose Settings → Pages → Source → GitHub Actions. The workflow then publishes the dashboard automatically. It builds task prompts for the installed Skill. See [Dashboard guide](DASHBOARD.md).
 
 The dashboard stores only the optional channel profile in the current browser's local storage. It does not send the profile to a server or connect to YouTube.
 
