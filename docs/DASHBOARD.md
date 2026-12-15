@@ -1,19 +1,42 @@
 # Dashboard companion
 
-The repository includes a lightweight static dashboard in the root-level index.html file.
+The repository includes a responsive static dashboard at the root-level `index.html`.
+
+## Open the hosted dashboard
+
+After the GitHub Pages workflow has completed successfully:
+
+https://nadeemahmadbc.github.io/autonomous-youtube-channel-manager/
+
+If the site has not deployed yet, open `index.html` locally in a modern browser.
 
 ## What it does
-- Responsive workspace for niche research, ideas, scripts, production planning, SEO/upload preparation, analytics review, and channel setup.
-- Generates task-specific prompts that users can copy into Claude, ChatGPT, or another compatible host where this Agent Skill is installed.
+
+- Provides navigation for overview, niche research, video ideas, script writing, production planning, SEO/upload preparation, analytics review and channel setup.
+- Builds task-specific prompts that users can copy into Claude, ChatGPT or another compatible AI host where the Agent Skill is installed.
 - Saves the optional channel profile in the current browser using local storage.
+- Works without a build system, package installation, paid service or backend.
+
+## Typical workflow
+
+1. Install the root `SKILL.md` in a compatible AI host.
+2. Open the dashboard and complete Channel Setup.
+3. Choose a workflow and enter the requested details.
+4. Generate and copy the prompt.
+5. Paste it into the AI conversation where the Skill is enabled.
+6. Review evidence and outputs; approve consequential actions yourself.
 
 ## What it does not do
-- It is not an AI model, backend, account system, or YouTube integration.
-- It does not connect to YouTube, fetch live metrics, upload videos, schedule releases, or generate media.
-- It does not store credentials. Never paste API keys, passwords, OAuth tokens, or recovery codes into the dashboard.
 
-## Run locally
-Open index.html in a modern browser. No build step, package install, server, or paid service is required.
+- It is not an AI model, backend, account system or YouTube integration.
+- It does not connect to YouTube, fetch live metrics, upload videos, schedule releases or generate media.
+- It does not store credentials or send the locally saved profile to a server.
+- It cannot make an AI host follow the Skill; the Skill must be installed or supplied separately.
 
-## Publish as a website
-The repository owner can enable GitHub Pages in repository Settings → Pages and select the main branch and /(root) folder. After Pages finishes deploying, the dashboard will be available at the repository's Pages URL. Pages hosting must be enabled by the repository owner; adding this file alone does not publish a live website.
+## Privacy
+
+The channel profile is stored with browser local storage on the device/browser where it is entered. Do not use a shared or public computer for private channel notes. Clear the browser's site data or use the dashboard's Clear local profile control to remove the saved profile from that browser.
+
+## Deployments
+
+The GitHub Actions workflow in `.github/workflows/deploy-pages.yml` validates the dashboard and deploys `index.html` to GitHub Pages on changes to the dashboard or its validation script. The repository must permit GitHub Actions to deploy Pages. Check the Actions tab for the deployment result.
