@@ -1,8 +1,9 @@
 import { useMemo, useState } from "react";
+import { buildTaskPrompt } from "./lib/prompt";
 import {
-  Activity, ArrowUpRight, BarChart3, BookOpen, Check, ChevronRight,
+  Activity, ArrowUpRight, BarChart3, Check, ChevronRight,
   Clapperboard, Command, Compass, Copy, FileText, Gauge, Lightbulb,
-  ListVideo, Menu, Search, Settings2, ShieldCheck, Sparkles, WandSparkles,
+  ListVideo, Menu, Settings2, ShieldCheck, Sparkles, WandSparkles,
   X, Youtube,
 } from "lucide-react";
 
@@ -60,26 +61,13 @@ function App() {
   }
 
   function buildPrompt() {
-    const task = {
-      research: "Research and score viable YouTube niches using current, dated evidence. Compare demand, competition, small-channel outliers, repeatability, originality, risks and production feasibility. Return a shortlist and a low-cost validation experiment.",
-      ideas: "Generate original video ideas from current demand, audience questions and competitor gaps. For each, include viewer promise, unique angle, evidence, hook, format, effort and risk. Rank transparently; do not promise virality.",
-      scripts: "Develop an original, voiceover-ready script. Include three hooks, a clear promise, structured story beats, visual directions, transitions, ending, fact-check checklist and source links. Never invent facts or imitate another creator.",
-      production: "Create a production plan with scene-by-scene shots, timestamps, narration, visual prompts, on-screen text, sound design, asset rights, editing notes and a realistic free-first workflow.",
-      publishing: "Prepare accurate YouTube packaging: title options, recommended title, description, chapters only when timestamps exist, relevant tags, thumbnail concepts and a complete pre-publish checklist. Do not upload or schedule.",
-      analytics: "Analyze only the metrics supplied or available through an authorized integration. State the time range, data limitations and likely bottleneck. Recommend three measurable experiments; never invent missing data.",
-      overview: "Review the channel plan and identify the highest-value next action.",
-      settings: "Help complete the channel operating brief without asking for information already provided.",
-    }[active];
-
-    setPrompt([
-      "Use the Autonomous YouTube Channel Manager skill.",
-      `Channel: ${channelName.trim() || "not yet named"}.`,
-      `Audience: ${audience.trim() || "not specified"}.`,
-      `Budget: ${budget === "zero" ? "zero cash; do not use paid services or credits" : budget}.`,
-      `Working brief: ${brief.trim() || "Use only established context; identify genuinely blocking unknowns."}`,
-      task,
-      "Research current claims and cite sources with dates. Separate facts, estimates and hypotheses. Do not request secrets. Ask for explicit approval before spending money, publishing, scheduling, deleting content or changing channel settings. Never claim an integration or action succeeded unless verified.",
-    ].join("\n\n"));
+    setPrompt(buildTaskPrompt({
+      task: active,
+      channelName,
+      audience,
+      budget,
+      brief,
+    }));
   }
 
   async function copyPrompt() {
