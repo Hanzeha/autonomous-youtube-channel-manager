@@ -1,8 +1,8 @@
 import { useMemo, useState } from "react";
 import {
-  Activity, ArrowUpRight, BarChart3, BookOpen, Check, ChevronRight,
+  Activity, ArrowUpRight, BarChart3, Check, ChevronRight,
   Clapperboard, Command, Compass, Copy, FileText, Gauge, Lightbulb,
-  ListVideo, Menu, Search, Settings2, ShieldCheck, Sparkles, WandSparkles,
+  ListVideo, Menu, Settings2, ShieldCheck, Sparkles, WandSparkles,
   X, Youtube,
 } from "lucide-react";
 
