@@ -25,6 +25,33 @@ A free-first, reusable Agent Skill and companion dashboard for planning and impr
 - Free-first budget controls and research-credit conservation.
 - A responsive dashboard that builds task-specific prompts for the installed Skill.
 
+## Technology and application architecture
+
+The portable `SKILL.md` stays in Markdown for cross-host compatibility. The application foundation is being upgraded separately:
+
+- **Dashboard:** React + TypeScript + Vite in `apps/dashboard`.
+- **API:** Python + FastAPI in `apps/api`.
+- **Quality:** strict TypeScript checks, Vitest unit tests, Ruff lint and pytest.
+- **YouTube access:** planned through the official YouTube API and OAuth 2.0; not connected yet.
+
+The new application foundation is under active development. The current public static dashboard remains the fallback until the new app has passed the full release and deployment checks. See [Architecture and upgrade plan](docs/ARCHITECTURE.md).
+
+### Run the dashboard locally
+
+    cd apps/dashboard
+    npm install
+    npm run dev
+
+### Run the API locally
+
+    cd apps/api
+    python -m venv .venv
+    source .venv/bin/activate
+    python -m pip install -e ".[dev]"
+    uvicorn app.main:app --reload
+
+The API currently exposes a health endpoint only. Authentication, persistent workspaces, YouTube OAuth, analytics, upload operations and AI/media providers are not yet implemented.
+
 ## How the dashboard and Skill work together
 
 1. Install the root `SKILL.md` in an AI host that supports Agent Skills (or attach it as project instructions where native Skills are unavailable).
@@ -91,6 +118,7 @@ Check current official guidance before publishing. The user remains responsible 
 ## Project documentation
 
 - [Dashboard guide](docs/DASHBOARD.md)
+- [Architecture and upgrade plan](docs/ARCHITECTURE.md)
 - [Installation and first run](docs/INSTALLATION.md)
 - [Version 1.1.0 release notes](docs/RELEASE_NOTES_v1.1.0.md)
 - [Changelog](CHANGELOG.md)

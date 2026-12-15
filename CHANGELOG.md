@@ -2,6 +2,14 @@
 
 All notable changes to this project are documented here.
 
+## [Unreleased]
+
+- Started a React + TypeScript dashboard foundation in `apps/dashboard`.
+- Added a Python + FastAPI API foundation in `apps/api` with a health endpoint.
+- Added strict frontend type-checking, prompt-builder unit tests, backend linting and API tests.
+- Added an architecture plan that separates the portable Skill from the application and documents integration/security stages.
+
+
 ## 1.1.0 — 2026-12-15
 
 - Added a responsive dashboard companion with seven workflow tools and channel setup.
