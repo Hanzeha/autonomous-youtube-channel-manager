@@ -39,4 +39,4 @@ The channel profile is stored with browser local storage on the device/browser w
 
 ## Deployments
 
-The GitHub Actions workflow in `.github/workflows/deploy-pages.yml` validates the dashboard and deploys `index.html` to GitHub Pages on changes to the dashboard or its validation script. The repository must permit GitHub Actions to deploy Pages. Check the Actions tab for the deployment result.
+Before the first deployment, the repository owner must enable Pages once: open repository Settings → Pages → Build and deployment → Source, then select **GitHub Actions** and save. The connected GitHub automation cannot change this repository setting because its authorization does not include Pages administration. After this one-time setting, the workflow in `.github/workflows/deploy-pages.yml` validates the dashboard and deploys `index.html` automatically when the dashboard or its validation script changes. Check the Actions tab for the deployment result.
