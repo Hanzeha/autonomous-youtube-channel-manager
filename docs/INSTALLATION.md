@@ -1,34 +1,73 @@
 # Installation and first run
 
-Autonomous YouTube Channel Manager is an instruction skill. It guides an AI assistant through a YouTube channel workflow; it does not independently connect to YouTube, run in the background, or publish videos without a supported integration and user authorization.
+Autonomous YouTube Channel Manager is a portable Agent Skill. It gives an AI assistant a structured operating playbook; it is not a standalone AI model or a YouTube account integration.
 
-## Install
+## Get the Skill
 
-1. Open the skill-compatible AI app you want to use.
-2. Find its Skills, Extensions, or custom-instructions import area.
-3. Import the repository's root SKILL.md file, or upload the file if the app supports file-based installation.
-4. Enable the skill for the conversation or workspace.
-5. Start with a channel brief and ask for a research-backed launch plan.
+- Download the repository ZIP: https://github.com/Nadeemahmadbc/autonomous-youtube-channel-manager/archive/refs/heads/main.zip
+- Or download only [SKILL.md](../SKILL.md).
+- The Skill's main instruction file is always the root-level `SKILL.md`.
 
-The exact import steps vary by host app. Consult that app's current documentation if its interface differs.
+## Install in an AI host
 
-## First-run brief
+1. Open the AI app's Skills, Extensions, Agent Skills, or custom-instructions area.
+2. If it supports Agent Skills folders, import the repository folder and keep the folder name `autonomous-youtube-channel-manager`.
+3. If it supports only file uploads, upload the root `SKILL.md`.
+4. Enable the Skill for the workspace or conversation.
+5. Start a new conversation and use one of the example prompts below.
 
-Provide:
-- Channel URL or a statement that the channel is new.
-- Target language and audience geography.
-- Topic interests and topics to avoid.
-- Publishing cadence and available production time.
-- Whether the channel is faceless, on-camera, animation, or screen-recording based.
-- Budget ceiling (default: zero).
-- Any tools already available to you.
+Host interfaces and supported formats change. If an app does not support Skills, you can still attach or paste `SKILL.md` as project instructions, but that is not the same as native Skill installation. Do not assume that every AI app supports the same import method.
 
-Do not provide passwords, API keys, recovery codes, or session cookies.
+## First-run prompts
 
-## Safe operating defaults
+**Research a channel direction**
 
-- Research before choosing a niche.
-- Label estimates and uncertainty; do not promise views, revenue, or virality.
-- Prefer original demonstrations, commentary, and meaningful editing over repetitive mass-produced content.
-- Verify current tool pricing, quotas, commercial-use rights, and watermark rules before recommending production tools.
-- Require the user's explicit approval before spending money, publishing or scheduling publicly, changing visibility, deleting content, or changing channel settings.
+    Use the Autonomous YouTube Channel Manager skill.
+    My target audience is [country/language], my budget is zero,
+    and my available production time is [hours per week].
+    Research a shortlist of viable channel niches using current evidence.
+    Show sources, risks, confidence and a low-cost validation plan.
+    Do not spend credits or choose a niche without my approval.
+
+**Plan one video**
+
+    Use the skill. For my approved niche [niche], find 10 original video ideas.
+    Rank them by evidence, audience fit, originality and production effort.
+    Then recommend one idea and explain why. Do not write the full script yet.
+
+**Review a video**
+
+    Use the skill to review this video's performance.
+    Here are the metrics and date range: [paste metrics].
+    Identify what the data supports, what remains uncertain,
+    and three experiments for the next upload.
+
+## Use the companion dashboard
+
+Open the [YouTube Studio AI dashboard](https://nadeemahmadbc.github.io/autonomous-youtube-channel-manager/) after the Pages deployment succeeds. It builds task prompts for the installed Skill. See [Dashboard guide](DASHBOARD.md).
+
+The dashboard stores only the optional channel profile in the current browser's local storage. It does not send the profile to a server or connect to YouTube.
+
+## First-run channel brief
+
+Provide only the details the AI cannot already know:
+- Existing channel URL or confirmation that it is new.
+- Target countries, language and audience.
+- Topics to explore or avoid.
+- Format: long-form, Shorts, faceless, on-camera, animation or screen recording.
+- Publishing capacity and available production time.
+- Budget ceiling (zero by default).
+- Tools and assets already available.
+
+Never provide passwords, API keys, recovery codes, OAuth tokens or session cookies in chat.
+
+## Capability boundaries
+
+Installing the Skill does not grant account access, fetch private analytics, generate videos, upload content or run background schedules. Those require separate tools and secure authorization. The Skill must explain missing connections rather than pretending an action succeeded.
+
+## Safety defaults
+
+- Research before choosing a niche; date and cite current evidence.
+- Label estimates and uncertainty; never promise views, revenue or virality.
+- Verify tool pricing, quotas, watermarks and commercial-use rights.
+- Require explicit approval before spending, public publishing, scheduling, deleting content or changing channel settings.
